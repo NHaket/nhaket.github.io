@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Postdoctoral Affiliate, University of Cambridge
+subtitle: Linguist and Philosopher of Language
 
 profile:
   align: right
@@ -10,8 +10,9 @@ profile:
 
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>Postdoctoral Affiliate</p>
-    <p>University of Cambridge</p>
+    <p>Admissions and Participation Coordinator</p>
+    <p>King's College, Cambridge</p>
+    <p>Postdoctoral Affiliate, University of Cambridge</p>
     <p>nch35 [at] cam.ac.uk</p>
 
 news: true
@@ -31,7 +32,7 @@ I'm a linguist and a philosopher of language. I work on word meaning — how it 
 
 I finished my PhD at Cambridge in 2026, supervised by Kasia Jaszczolt. It was about conceptual engineering, the practice of deliberately revising what a word means. My argument was that the field has been looking at the wrong unit: it treats words in isolation, when what people actually communicate is whole propositions, assembled from the words plus context plus a good deal of unspoken assumption. I used Kasia's Default Discourse Semantics to make that case properly, and then tested it with corpus data and experiments instead of leaving it as theory.
 
-Right now I'm a Postdoctoral Affiliate at Cambridge, and I work on the FORSA project at the University of East Anglia, on how ideas of forgiveness differ between Xhosa- and English-speaking communities in South Africa and what that means for restorative justice. Earlier in 2026 I spent six months at UEA with Eugen Fischer and Paul Engelhardt, running the statistics for experiments on how the stereotypes attached to a word can push people into bad reasoning. I'm still working with them on it.
+I'm currently Admissions and Participation Coordinator at King's College, Cambridge, alongside a Postdoctoral Affiliation in the Faculty. I also work on the FORSA project at the University of East Anglia, on how ideas of forgiveness differ between Xhosa- and English-speaking communities in South Africa and what that means for restorative justice. Earlier in 2026 I spent six months at UEA with Eugen Fischer and Paul Engelhardt, running the statistics for experiments on how the stereotypes attached to a word can push people into bad reasoning. I'm still working with them on it.
 
 Before Cambridge I did a research master's at Leiden. The upshot of all this is a slightly odd combination of skills: formal semantics and philosophy of language on one side, corpus methods, NLP and statistics on the other. It's a useful place to stand, since the questions I care about tend to need both.
 

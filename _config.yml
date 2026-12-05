@@ -8,6 +8,9 @@ last_name: Haket
 contact_note: >
   Email is the best way to reach me!
 keywords: Nina Haket, Nina, Haket, PhD, Linguistics, Pragmatics, Cambridge # add your own keywords or leave empty
+description: >
+  Nina Haket is a linguist and philosopher of language at the University of Cambridge,
+  working on word meaning, conceptual engineering, and how meanings change.
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 𝓝 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -57,9 +60,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://ninahaket.com/assets/img/profile.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -129,25 +132,20 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - LICENSE
-  - lighthouse_results/
+  - node_modules/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
-  - readme_preview/
   - vendor
-  - _pages/blog.md
   - _posts/
-  - assets/jupyter/blog.ipynb
-  - _pages/blog.md
-  - _posts/
-  - assets/jupyter/blog.ipynb
 keep_files:
   - CNAME
   - .nojekyll
 
 # Plug-ins
+# Note: the Gemfile's :jekyll_plugins group is auto-required by Jekyll, so these
+# load whether or not they are listed here. To actually drop one, remove the gem.
 plugins:
   - jekyll-archives
   - jekyll-email-protect
@@ -335,7 +333,7 @@ enable_openpanel_analytics: false # enables Openpanel analytics (https://openpan
 enable_google_verification: false # enables google site verification
 enable_bing_verification: false # enables bing site verification
 enable_masonry: true # enables automatic project cards arrangement
-enable_math: true # enables math typesetting (uses MathJax)
+enable_math: false # enables math typesetting (uses MathJax) - no page uses math, so this stays off to avoid loading MathJax sitewide
 enable_tooltips: false # enables automatic tooltip links generated for each section titles on pages and posts
 enable_darkmode: false # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
