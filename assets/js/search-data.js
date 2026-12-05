@@ -79,6 +79,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-ve-been-invited-to-give-a-talk-at-the-valence-asymmetries-seminar-universitat-pompeu-fabra-spain-in-2027",
           title: 'I’ve been invited to give a talk at the Valence Asymmetries seminar, Universitat...',
           description: "",
+          section: "News",},{id: "news-i-have-joined-king-s-college-cambridge-as-admissions-and-participation-coordinator",
+          title: 'I have joined King’s College, Cambridge as Admissions and Participation Coordinator.',
+          description: "",
           section: "News",},{id: "projects-navigating-meaning-spaces-a-contextualist-perspective-on-conceptual-engineering",
           title: 'Navigating Meaning Spaces; A Contextualist Perspective on Conceptual Engineering',
           description: "PhD Research Project",
@@ -108,6 +111,6 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=9CA6SFUAAAAJ&hl", "_blank");
+          window.open("https://scholar.google.com/citations?user=9CA6SFUAAAAJ", "_blank");
         },
       },];
