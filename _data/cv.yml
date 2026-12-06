@@ -9,11 +9,16 @@
 - title: Current Position
   type: time_table
   contents:
-    - title: Admissions and Participation Coordinator
+    - title: Admissions and Participation Co-ordinator
       institution: King's College, Cambridge
-      year: 2026 - present
+      year: September 2026 - September 2027
       description: >
-        Coordinating admissions and widening participation activity for the College.
+        Admissions and outreach for the College, covering a cycle of 700-1,000 applicants.
+      items:
+        - Application assessment and management, including the organisation of admissions interviews.
+        - Database management and reporting on large admissions datasets.
+        - Statistical analysis of admissions and outreach data, including contextual data on matriculated students and pre- and post-event student surveys.
+        - Outreach organisation and evaluation, including residentials, road trips, tutoring and safeguarding, and an independent study of outreach activity across the Cambridge colleges.
     - title: Postdoctoral Affiliate
       institution: University of Cambridge
       year: 2026 - present
@@ -64,15 +69,27 @@
         - Sociolinguistics
         - Philosophy of Language
         - Experimental Philosophy
+    - title: Methods
+      items:
+        - Distributional semantics (BERT and transformer models)
+        - Corpus analysis
+        - Questionnaire design
+        - Annotation schema development
+        - Statistical modelling
     - title: Technical Competencies
       items:
-        - R
+        - R (mixed-effects models, ordinal regression, hierarchical and k-means clustering, Fisher's exact and Wilcoxon tests, Shiny)
         - Python
         - LaTeX
         - Large Language Models
         - Corpus Analysis Tools
         - Qualtrics
         - Prolific
+    - title: Languages
+      items:
+        - English (native)
+        - Dutch (native)
+        - French (intermediate)
 
 - title: Publications
   type: time_table
@@ -81,18 +98,22 @@
       year: 2026
       description: >
         Haket, N. (2026). From Words to Propositions: Rethinking Meaning Construction in Conceptual Engineering. Synthese, 208: 14 [Q1; top-ranked philosophy journal].
-    - title: When stereotypical inferences prevail in polysemy processing; Explaining fallacies of equivocation
-      year: Under Review
+    - title: When Stereotypical Inferences Prevail in Polysemy Processing; Explaining Fallacies of Equivocation
+      year: 2026
       description: >
-        Fischer, E., Haket, N., Stanton, K., Lazaridou-Chatzigoga, D. & Engelhardt, P. When stereotypical inferences prevail in polysemy processing: Explaining fallacies of equivocation. Mind and Language [Q1 in Linguistics and Language; Q1 in Philosophy]. Revisions submitted.
+        Fischer, E., Lazaridou-Chatzigoga, D., Stanton, K. H., Haket, N. & Engelhardt, P. E. (2026). When Stereotypical Inferences Prevail in Polysemy Processing: Explaining Fallacies of Equivocation. Mind & Language, early view, published online 5 November 2026 [Q1 in Linguistics and Language; Q1 in Philosophy]. https://doi.org/10.1111/mila.70069
+    - title: Not Even Newton's Word; Authority and Resistance in the Royal Society Corpus
+      year: 2026
+      description: >
+        Haket, N. (2026). Not Even Newton's Word: Authority and Resistance in the Royal Society Corpus. Transactions of the Philological Society, early view, published online 22 October 2026, open access. https://doi.org/10.1111/1467-968x.70044
     - title: Conceptual Engineering in the Age of Emerging Tech; A Bottom-Up Approach to Lexical Semantics
-      year: Provisionally Accepted
+      year: Accepted
       description: >
-        Haket, N. Conceptual Engineering in the Age of Emerging Tech: A Bottom-Up Approach to Lexical Semantics. In Conceptual Engineering for Emerging Technologies (eds. Isaac, Frank & Hopster). Routledge.
-    - title: Not Even Newton's Word
+        Haket, N. (accepted). Conceptual Engineering in the Age of Emerging Tech: A Bottom-Up Approach to Lexical Semantics. In Conceptual Engineering for Emerging Technologies (eds. M. Isaac, J. Frank & J. Hopster). Routledge.
+    - title: Experimental Argument Analysis; Fallacies and Biases in the Argument from Hallucination
       year: Under Review
       description: >
-        Haket, N. Not Even Newton's Word. Transactions of the Philological Society [Q2-ranked international peer-reviewed linguistics journal].
+        Fischer, E., Haket, N., Engelhardt, P. E. & Allen, K. Experimental Argument Analysis: Fallacies and Biases in the Argument from Hallucination. Under review, Synthese.
     - title: Contested Concepts and Conceptual Engineering
       year: Under Contract
       description: >
@@ -116,17 +137,19 @@
     - title: Language Contact and the Phylogeny and Phonology of Early English
       year: 2021
       description: >
-        Haket, N. (2021). Language Contact and the Phylogeny and Phonology of Early English. Journal of the Undergraduate Linguistics Association of Great Britain, 1(1), 1–32.
+        Haket, N. (2021). Language Contact and the Phylogeny and Phonology of Early English. Journal of the Undergraduate Linguistics Association of Britain, 1(1), 1–32. https://doi.org/10.5281/zenodo.8184071
+    - title: Navigating Meaning Spaces; A Contextualist Perspective on Conceptual Engineering
+      year: Thesis
+      description: >
+        Haket, N. (2026). Navigating Meaning Spaces: A Contextualist Perspective on Conceptual Engineering. PhD thesis, University of Cambridge.
 
 - title: Grants, Honors, and Awards
   type: time_table
   contents:
-    - year: 2026
-      items:
-        - Shortlisted for the Trinity College Junior Research Fellowship (Cambridge), a highly competitive early-career award attracting hundreds of applicants from leading global universities.
     - year: 2025
       items:
-        - International Pragmatics Association Conference Full Bursary (£2,500). Competitive funding for presentation at the premier international pragmatics conference, Brisbane.
+        - Shortlisted for the Trinity College Junior Research Fellowship (Cambridge), a highly competitive early-career award attracting hundreds of applicants from leading global universities.
+        - International Pragmatics Association Conference Full Bursary (£2,500, one of ten awarded). Competitive funding covering registration, travel and accommodation for the premier international pragmatics conference, Brisbane.
     - year: 2023
       items:
         - TAL Research Area Workshops (RAW) funding (£700) to organise a student-led interdisciplinary workshop.
@@ -204,13 +227,32 @@
         - Supported an international workshop on ethical questions in linguistic research.
         - Responsibilities included workshop preparation, material collation, publication coordination, and communications with participants across varied disciplines.
 
+- title: Research Collaborations
+  type: time_table
+  contents:
+    - title: External Collaborator, "Experimental and Computational Methods in Conceptual Engineering"
+      institution: University of Seville
+      year: 2026 - 2029
+      description: >
+        National project funded by the Spanish State Research Agency (Proyectos de Generación de Conocimiento), led by Dr Hugo Viciana and Dr Javier Anta. Other collaborators include Mark Alfano, Edouard Machery, and Anna Alexandrova.
+
 - title: Conference Presentations
   type: time_table
   contents:
     - title: >
-        *Invited talk at the Valence Asymmetries seminar, Universitat Pompeu Fabra, Spain.
+        *Navigating Meaning Spaces. Valence Asymmetries seminar, Universitat Pompeu Fabra, 8 February 2027 (forthcoming).
       year: 2027
       invited: true
+    - title: >
+        *Navigating Meaning Spaces. Experimental Pragmatics Seminar, University of East Anglia (forthcoming).
+      year: 2027
+      invited: true
+    - title: >
+        What Should Our Words Mean? International Pragmatics Association Conference, Helsinki (forthcoming).
+      year: 2027
+    - title: >
+        Explicit and Implicit Threats: How Context Shapes Speaker Commitment. International Pragmatics Association Conference, Helsinki (forthcoming). With Misha Muller and Napoleon Katsos.
+      year: 2027
     - title: >
         Experimental argument analysis: Empirically examining the argument from hallucination. 6th Experimental Philosophy Conference, Sardinia. Co-authors: Eugen Fischer, Paul Engelhardt.
       year: 2026
@@ -283,6 +325,12 @@
         Supervised extended independent research projects in semantics, pragmatics, and discourse analysis. Dissertation supervision at Cambridge is typically reserved for more senior academic staff.
       items:
         - '"The Flirting Game: A pragmatic analysis of collaborative meaning negotiation in flirting interactions." The student achieved a high first-class mark (2024–25).'
+        - "Two projects ongoing in 2026–27: AI versus human understanding of moral concepts (cross-cultural forgiveness vignettes), and an experimental approach to semantic externalism."
+    - title: Examiner and Marker
+      institution: University of Cambridge
+      year: 2026 - present
+      description: >
+        Set examination questions for advanced semantics and pragmatics. Assessed Master of Studies Linguistics coursework and marked scripts for Li2, Li10, and the MSt Language Acquisition paper.
     - title: Project Supervisor
       institution: University of Cambridge
       year: 2024 - present
@@ -299,12 +347,12 @@
       institution: University of Cambridge
       year: April - September 2025
       description: >
-        Co-organised one of the field's flagship international conferences: a three-day event with 250 attendees across in-person and online components. Responsibilities included speaker invitation and coordination, programme scheduling, promotional materials, and participant communications.
-    - title: Organiser, Abstract Concepts, Perception, and Language Workshop
+        Co-organised one of the field's flagship international conferences (a series founded in Cambridge in 2005): a three-day event with 250 attendees across in-person and online components. Responsible for social organisation, on-the-day support, and accommodation.
+    - title: Co-Organiser, Abstract Concepts, Perception, and Language Workshop
       institution: University of Cambridge
       year: October 2023 - April 2024
       description: >
-        Independently conceived, secured competitive TAL Research Area Workshops funding for, and delivered a one-day interdisciplinary workshop. Managed all aspects including call for abstracts, speaker selection, catering, promotional materials, and day-of coordination.
+        Organised with a fellow PhD student. Secured competitive TAL Research Area Workshops funding and ran the call for abstracts, speaker selection, and logistics for 36 registered attendees, designing the day to give early-career researchers a platform.
     - title: Organiser, LaTeX Workshop
       institution: Theoretical and Applied Linguistics Department, University of Cambridge
       year: November 2023
@@ -323,10 +371,10 @@
       year: 2022 - 2026
       description: >
         Founded and convene a bi-weekly Cambridge University meeting in which authors of recently published papers are invited to discuss their work. Responsibilities include selecting papers for discussion, contacting and briefing authors, moderating meetings, and communicating with a university-wide membership. Maintained consistent programming across three years.
-    - title: Editor, Cambridge Occasional Papers in Linguistics
+    - title: Leading Editor, Cambridge Occasional Papers in Linguistics
       year: 2022 - 2025
       description: >
-        Delivered three annual volumes as sole editor without a missed deadline: solicited and assessed submissions, managed all author correspondence, proofread and copy-edited accepted manuscripts, oversaw LaTeX typesetting, and managed print and digital distribution.
+        Led a team of five editors to deliver three annual volumes (27 published articles) without a missed deadline: solicited and assessed submissions, managed all author correspondence, proofread and copy-edited accepted manuscripts, oversaw LaTeX typesetting, and managed print and digital distribution.
 
 - title: Public Communications and Outreach
   type: time_table
